@@ -1,0 +1,6 @@
+runtime
+build_exe.py
+build
+dist
+LUT转换器.spec
+.idea
